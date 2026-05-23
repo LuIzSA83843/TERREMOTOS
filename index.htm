@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sismología Multidisciplinaria | Cronos Magazine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+    <div id="main-content" style="display: grid;">
+        
+        <nav class="magazine-sidebar">
+            <div class="sidebar-logo" onclick="mostrarSeccion('portada')">
+                <span>CRONOS</span>
+                <small>SÍSMICO</small>
+            </div>
+            <div class="sidebar-menu">
+                <button class="nav-btn active" id="btn-portada" onclick="mostrarSeccion('portada')">Portada</button>
+                <div class="menu-separator">ENSAYOS</div>
+                <button class="nav-btn" id="btn-ecologia" onclick="mostrarSeccion('ecologia')">Ecología</button>
+                <button class="nav-btn" id="btn-salud" onclick="mostrarSeccion('salud')">Salud y Soc.</button>
+                <button class="nav-btn" id="btn-calculo" onclick="mostrarSeccion('calculo')">Cálculo Integral</button>
+                <button class="nav-btn" id="btn-historia" onclick="mostrarSeccion('historia')">Historia Univ.</button>
+                <button class="nav-btn" id="btn-filosofia" onclick="mostrarSeccion('filosofia')">Filosofía y Ética</button>
+                <button class="nav-btn" id="btn-ingles" onclick="mostrarSeccion('ingles')">Technical English</button>
+                <div class="menu-separator">EXTRAS</div>
+                <button class="nav-btn" id="btn-mapa" onclick="mostrarSeccion('mapa')">Mapa Global</button>
+            </div>
+            <div style="height: 40px;"></div> </nav>
+
+        <main class="magazine-pages-container">
+            
+            <section id="pane-portada" class="magazine-pane active">
+                </section>
+
+            <section id="pane-materia" class="magazine-pane materia-view">
+                <div class="materia-content-wrapper">
+                    <span class="section-label" id="materia-label">INVESTIGACIÓN ACADÉMICA</span>
+                    <h2 id="materia-titulo" class="materia-main-title">Título de la Materia</h2>
+                    <hr class="editorial-hr">
+                    <div id="materia-detalle" class="materia-body-text">
+                        </div>
+                    <div class="materia-editorial-footer">
+                        Análisis sísmico multidisciplinario 2026 • Cronos Magazine Digital
+                    </div>
+                </div>
+            </section>
+
+            <section id="pane-mapa" class="magazine-pane">
+                <span class="section-label" style="text-align: center; display: block; margin-top: 40px;">CARTOGRAFÍA GLOBAL</span>
+                <h2 class="magazine-section-title">Monitor de Eventos Históricos</h2>
+                <div class="monitor-layout">
+                    <div class="event-list">
+                        <div class="event-item" onclick="navegarAMapa('Valdivia, Chile')">
+                            <strong>Valdivia, Chile (1960)</strong>
+                            <span>Magnitud: 9.5</span>
+                        </div>
+                        <div class="event-item" onclick="navegarAMapa('Prince William Sound, Alaska')">
+                            <strong>Alaska, USA (1964)</strong>
+                            <span>Magnitud: 9.2</span>
+                        </div>
+                        <div class="event-item" onclick="navegarAMapa('Tohoku, Japan')">
+                            <strong>Tohoku, Japón (2011)</strong>
+                            <span>Magnitud: 9.1</span>
+                        </div>
+                        <div class="event-item" onclick="navegarAMapa('Mexico City, Mexico')">
+                            <strong>CDMX, México (1985)</strong>
+                            <span>Magnitud: 8.1</span>
+                        </div>
+                    </div>
+                    <div class="map-viewport">
+                        <iframe id="google-maps-visor" src="about:blank" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+<script src="js/portada.js"></script>
+
+    <script src="js/ecologia.js"></script>
+    <script src="js/salud.js"></script>
+    <script src="js/calculo.js"></script>
+    <script src="js/historia.js"></script>
+    <script src="js/filosofia.js"></script>
+    <script src="js/ingles.js"></script>
+</body>
+</html>
